@@ -1,0 +1,30 @@
+{
+  "key": "au",
+  "name": "Australia",
+  "updated": "2026-12-06T07:26:41Z",
+  "jobs": [
+    {
+      "id": "workable:b6bdd21b-568d-40a1-95d2-d7fcaec4941d",
+      "company": "Canibuild Au Pty Ltd",
+      "title": "AI-Native Product Engineer (Remote)",
+      "location": "Australia / Remote",
+      "url": "https://jobs.workable.com/view/oyP1s9KKT9gLCQQdcUEfac/ai-native-product-engineer-(remote)-in-australia-at-canibuild-au-pty-ltd",
+      "source": "Workable",
+      "posted": "2026-12-04",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-04T07:54:43Z",
+      "closed": false
+    }
+  ]
+}

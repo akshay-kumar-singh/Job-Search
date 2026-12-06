@@ -1,0 +1,30 @@
+{
+  "key": "dk",
+  "name": "Denmark",
+  "updated": "2026-12-06T07:26:41Z",
+  "jobs": [
+    {
+      "id": "greenhouse:trustpilot:8433965",
+      "company": "Trustpilot",
+      "title": "Trust Tech - Software Engineer II",
+      "location": "Copenhagen",
+      "url": "https://corporate.trustpilot.com/careers/job/8433965?gh_jid=8433965",
+      "source": "Company careers",
+      "posted": "2026-12-01",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 90,
+      "years": null,
+      "stretch": false,
+      "why": "React, Node.js, TypeScript, Next.js, JavaScript, PostgreSQL, AWS, Docker",
+      "visa": [
+        "Posting is written in Danish"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-02T02:19:25Z",
+      "closed": false
+    }
+  ]
+}

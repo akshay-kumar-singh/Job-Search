@@ -1,0 +1,30 @@
+{
+  "key": "sa",
+  "name": "Saudi Arabia",
+  "updated": "2026-12-06T07:26:41Z",
+  "jobs": [
+    {
+      "id": "workable:6a140f1c-3553-495b-97d0-136e840ab463",
+      "company": "Sihamco",
+      "title": "Junior Software Developer",
+      "location": "Jeddah, Saudi Arabia",
+      "url": "https://jobs.workable.com/view/e6K4yU31v3QK2scDyAnb4D/junior-software-developer-in-jeddah-at-sihamco",
+      "source": "Workable",
+      "posted": "2026-11-29",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 52,
+      "years": null,
+      "stretch": false,
+      "why": "React, REST APIs, AWS, SQL, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-11-29T20:29:01Z",
+      "closed": false
+    }
+  ]
+}

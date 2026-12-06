@@ -1,0 +1,76 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2026-12-06T07:26:41Z",
+  "jobs": [
+    {
+      "id": "greenhouse:okta:8447941",
+      "company": "Okta",
+      "title": "Software Engineer II, Streaming Foundations",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941",
+      "source": "Company careers",
+      "posted": "2026-12-04",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 85,
+      "years": 3,
+      "stretch": true,
+      "why": "React, TypeScript, MongoDB, PostgreSQL, Microservices, REST APIs, AWS, Docker, Kafka",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-05T07:39:43Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10616609",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Customer Service Technologies",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10616609/software-development-engineer-customer-service-technologies",
+      "source": "Company careers",
+      "posted": "2026-11-30",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 55,
+      "years": 2,
+      "stretch": false,
+      "why": "React, AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-04T07:54:43Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10618407",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Scaling Efficiency, CloudTune",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10618407/software-development-engineer-ii-scaling-efficiency-cloudtune",
+      "source": "Company careers",
+      "posted": "2026-12-01",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 52,
+      "years": 2,
+      "stretch": false,
+      "why": "React, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-02T02:19:25Z",
+      "closed": false
+    }
+  ]
+}

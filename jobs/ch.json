@@ -1,0 +1,76 @@
+{
+  "key": "ch",
+  "name": "Switzerland",
+  "updated": "2026-12-06T07:26:41Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:webentwicklerin-fullstack-100-zurich-214870",
+      "company": "Escola GmbH",
+      "title": "Webentwickler:in Fullstack (w/m/d, 100%)",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/escola-gmbh/webentwicklerin-fullstack-100-zurich-214870",
+      "source": "Arbeitnow",
+      "posted": "2026-12-01",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 44,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript, Tailwind, Docker, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-02T02:19:25Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-robot-control-zurich-43639",
+      "company": "Flink",
+      "title": "Software Engineer - Robot Control",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
+      "source": "Arbeitnow",
+      "posted": "2026-12-03",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": null,
+      "stretch": false,
+      "why": "React",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-03T07:08:39Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-robot-platform-fleet-zurich-180754",
+      "company": "Flink",
+      "title": "Software Engineer - Robot Platform & Fleet",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
+      "source": "Arbeitnow",
+      "posted": "2026-12-03",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "Node.js",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-03T07:08:39Z",
+      "closed": false
+    }
+  ]
+}
