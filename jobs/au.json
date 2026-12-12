@@ -1,0 +1,30 @@
+{
+  "key": "au",
+  "name": "Australia",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "greenhouse:block:5505326008",
+      "company": "Block",
+      "title": "Software Engineer, Bank Rails",
+      "location": "Melbourne, Australia",
+      "url": "http://block.xyz/careers/jobs/5505326008?gh_jid=5505326008",
+      "source": "Company careers",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Payments",
+      "fit": 47,
+      "years": 3,
+      "stretch": true,
+      "why": "Redis, Microservices, AWS, Kafka, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-12T05:51:45Z",
+      "closed": false
+    }
+  ]
+}

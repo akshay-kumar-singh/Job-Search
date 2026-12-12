@@ -1,0 +1,30 @@
+{
+  "key": "ie",
+  "name": "Ireland",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "greenhouse:elastic:8477762",
+      "company": "Elastic",
+      "title": "Software Engineer II – Platform Observability & Analytics",
+      "location": "Ireland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8477762&gh_jid=8477762",
+      "source": "Company careers",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 43,
+      "years": 3,
+      "stretch": true,
+      "why": "Node.js",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-12T05:51:45Z",
+      "closed": false
+    }
+  ]
+}

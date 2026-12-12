@@ -1,0 +1,57 @@
+{
+  "boards": [
+    {
+      "ats": "ashby",
+      "slug": "prowork.ai",
+      "name": "Prowork",
+      "discovered": "hn"
+    },
+    {
+      "ats": "workable",
+      "slug": "polaron",
+      "name": "Polaron",
+      "discovered": "hn"
+    },
+    {
+      "ats": "lever",
+      "slug": "provectus",
+      "name": "Provectus",
+      "discovered": "hn"
+    },
+    {
+      "ats": "ashby",
+      "slug": "workwhilejobs",
+      "name": "WorkWhile",
+      "discovered": "hn"
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "lettrlabs",
+      "name": "LettrLabs",
+      "discovered": "hn"
+    },
+    {
+      "ats": "workable",
+      "slug": "stride-health-1",
+      "name": "Stride",
+      "discovered": "hn"
+    },
+    {
+      "ats": "ashby",
+      "slug": "GDI",
+      "name": "Global Development Incubator (GDI)",
+      "discovered": "hn"
+    }
+  ],
+  "checked": [
+    "ashby:charge-robotics",
+    "ashby:gdi",
+    "ashby:prowork.ai",
+    "ashby:workwhilejobs",
+    "greenhouse:lettrlabs",
+    "lever:cx2",
+    "lever:provectus",
+    "workable:polaron",
+    "workable:stride-health-1"
+  ]
+}

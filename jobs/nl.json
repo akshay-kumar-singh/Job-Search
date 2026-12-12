@@ -1,0 +1,103 @@
+{
+  "key": "nl",
+  "name": "Netherlands",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:full-stack-developer-eindhoven-23195",
+      "company": "GradeMatch",
+      "title": "Full Stack Developer",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/full-stack-developer-eindhoven-23195",
+      "source": "Arbeitnow",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 61,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript, JavaScript, Microservices",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for Dutch",
+        "Posting is written in Dutch"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-12T05:51:45Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:frontend-engineer-zoetermeer-117629",
+      "company": "Shiftbase B.V.",
+      "title": "Frontend Engineer",
+      "location": "Zoetermeer, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/shiftbase-bv/frontend-engineer-zoetermeer-117629",
+      "source": "Arbeitnow",
+      "posted": "2026-12-12",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 58,
+      "years": 3,
+      "stretch": true,
+      "why": "React, TypeScript",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-12T05:51:45Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:frontend-engineer-rotterdam-131483",
+      "company": "Mendix",
+      "title": "Frontend Engineer",
+      "location": "Rotterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483",
+      "source": "Arbeitnow",
+      "posted": "2026-12-07",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 50,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-07T08:05:48Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:backend-developer-eindhoven-257496",
+      "company": "GradeMatch",
+      "title": "Backend Developer",
+      "location": "Eindhoven, Noord-Brabant, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/backend-developer-eindhoven-257496",
+      "source": "Arbeitnow",
+      "posted": "2026-12-11",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 49,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript, Microservices, AWS, Docker, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for Dutch",
+        "Posting is written in Dutch"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-12T05:51:45Z",
+      "closed": false
+    }
+  ]
+}

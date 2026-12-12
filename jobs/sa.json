@@ -1,0 +1,53 @@
+{
+  "key": "sa",
+  "name": "Saudi Arabia",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "workable:eedd007e-e0b1-4323-8dd2-f5a165e2eb01",
+      "company": "Squadio",
+      "title": "Software Engineer ( ROR - Python )",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://jobs.workable.com/view/vuL4GnP2HqWGEG5aFJnd8T/software-engineer-(-ror---python-)-in-riyadh-at-squadio",
+      "source": "Workable",
+      "posted": "2026-12-07",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 37,
+      "years": null,
+      "stretch": false,
+      "why": "PostgreSQL, Redis, Microservices, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-08T02:02:21Z",
+      "closed": false
+    },
+    {
+      "id": "workable:lucidya:EBC77D72AE",
+      "company": "Lucidya",
+      "title": "10x Backend Software Engineer - Saudi National",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://apply.workable.com/j/EBC77D72AE",
+      "source": "Company careers",
+      "posted": "2026-12-07",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "Title match only - this listing has no description",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-08T02:02:21Z",
+      "closed": false
+    }
+  ]
+}

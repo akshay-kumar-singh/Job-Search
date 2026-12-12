@@ -1,0 +1,122 @@
+{
+  "key": "ch",
+  "name": "Switzerland",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:full-stack-product-engineer-typescript-zurich-205555",
+      "company": "Everyman Health",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555",
+      "source": "Arbeitnow",
+      "posted": "2026-12-08",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 72,
+      "years": null,
+      "stretch": false,
+      "why": "React, Node.js, TypeScript, PostgreSQL, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-08T18:15:51Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-product-lausanne-211446",
+      "company": "Adaptyv",
+      "title": "Software Engineer, Product",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-product-lausanne-211446",
+      "source": "Arbeitnow",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 70,
+      "years": null,
+      "stretch": false,
+      "why": "React, Node.js, TypeScript, PostgreSQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-optimization-zurich-104320",
+      "company": "Endra",
+      "title": "Software Engineer - Optimization",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/endra/software-engineer-optimization-zurich-104320",
+      "source": "Arbeitnow",
+      "posted": "2026-12-08",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, PostgreSQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-09T03:46:35Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-lab-automation-lausanne-287284",
+      "company": "Adaptyv",
+      "title": "Software Engineer, Lab Automation",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-lab-automation-lausanne-287284",
+      "source": "Arbeitnow",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, PostgreSQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-backend-lausanne-132590",
+      "company": "Adaptyv",
+      "title": "Software Engineer, Backend",
+      "location": "Lausanne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-backend-lausanne-132590",
+      "source": "Arbeitnow",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, PostgreSQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    }
+  ]
+}

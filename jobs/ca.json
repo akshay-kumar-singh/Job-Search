@@ -1,0 +1,122 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2026-12-12T05:51:45Z",
+  "jobs": [
+    {
+      "id": "greenhouse:okta:8458119",
+      "company": "Okta",
+      "title": "Software Engineer II, Authn B2C Login - Social Connections (Auth0)",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
+      "source": "Company careers",
+      "posted": "2026-12-09",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 95,
+      "years": 2,
+      "stretch": false,
+      "why": "React, Node.js, TypeScript, JavaScript, MongoDB, PostgreSQL, REST APIs, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-10T14:25:28Z",
+      "closed": false
+    },
+    {
+      "id": "workable:a31d04eb-0527-4cad-b29c-f7f91c4df931",
+      "company": "Wisedocs AI",
+      "title": "Front End Engineer",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.workable.com/view/m9esKYNUZuhJ9cnkUDjofe/hybrid-front-end-engineer-in-toronto-at-wisedocs-ai",
+      "source": "Workable",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 54,
+      "years": 3,
+      "stretch": true,
+      "why": "React, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    },
+    {
+      "id": "workable:32aaf54e-fb81-423c-90f9-1c2a59de763e",
+      "company": "Sumble Inc",
+      "title": "Software Engineer (Integrations)",
+      "location": "Canada / Remote",
+      "url": "https://jobs.workable.com/view/7fTsGekdjnnN2A2wHDK1qE/remote-software-engineer-(integrations)-in-canada-at-sumble-inc",
+      "source": "Workable",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 52,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript, SQL",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    },
+    {
+      "id": "workable:d1bd461b-1649-4b97-981f-b2aa17052612",
+      "company": "Wisedocs AI",
+      "title": "Backend Engineer",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.workable.com/view/rUaX3yfBHAUjzUT9Ho6G1J/hybrid-backend-engineer-in-toronto-at-wisedocs-ai",
+      "source": "Workable",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 39,
+      "years": 3,
+      "stretch": true,
+      "why": "PostgreSQL, AWS, Docker",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10620203",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10620203/software-development-engineer-ii-aws-identity-iam-identity-center",
+      "source": "Company careers",
+      "posted": "2026-12-10",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-11T09:17:46Z",
+      "closed": false
+    }
+  ]
+}
