@@ -1,0 +1,78 @@
+{
+  "key": "de",
+  "name": "Germany",
+  "updated": "2026-12-19T16:59:52Z",
+  "jobs": [
+    {
+      "id": "workable:2dd3f404-9fc2-4e23-b7d9-508e4803e1d5",
+      "company": "Titanom Group",
+      "title": "Software Engineer, Web Development (all genders)",
+      "location": "Germering, Germany",
+      "url": "https://jobs.workable.com/view/6EdYAEXwsKf9JGVfmkb69i/software-engineer%2C-web-development-(all-genders)-in-germering-at-titanom-group",
+      "source": "Workable",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 58,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript, Next.js",
+      "visa": [
+        "Asks for German",
+        "Posting is written in German"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-16T06:01:34Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10631868",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Amazon Linux, AWS Development Center Dresden",
+      "location": "Dresden, Saxony, DEU",
+      "url": "https://www.amazon.jobs/en/jobs/10631868/software-development-engineer-amazon-linux-aws-development-center-dresden",
+      "source": "Company careers",
+      "posted": "2026-12-17",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, Microservices, AWS, SQL",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-17T22:01:44Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "location": "United Kingdom / Dublin / Hungary / Bulgaria / Switzerland / Denmark / Sweden / Zurich / Stockholm / London / Czechia / UAE / Berlin",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": true,
+      "closed_on": "2026-12-16"
+    }
+  ]
+}

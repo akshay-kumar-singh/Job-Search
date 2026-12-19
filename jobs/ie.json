@@ -1,0 +1,31 @@
+{
+  "key": "ie",
+  "name": "Ireland",
+  "updated": "2026-12-19T16:59:52Z",
+  "jobs": [
+    {
+      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "location": "United Kingdom / Dublin / Hungary / Bulgaria / Switzerland / Denmark / Sweden / Zurich / Stockholm / London / Czechia / UAE / Berlin",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": true,
+      "closed_on": "2026-12-16"
+    }
+  ]
+}

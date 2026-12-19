@@ -1,0 +1,30 @@
+{
+  "key": "jp",
+  "name": "Japan",
+  "updated": "2026-12-19T16:59:52Z",
+  "jobs": [
+    {
+      "id": "workable:512d322c-7c16-4da6-ba87-d819ad0125f0",
+      "company": "Sakana AI",
+      "title": "Software Engineer (Internal Operations)",
+      "location": "港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Japan",
+      "url": "https://jobs.workable.com/view/b2oPM1YR3W7LqryR3Lduwm/hybrid-software-engineer-(internal-operations)-in-%E6%B8%AF%E5%8C%BA%E9%BA%BB%E5%B8%83%E5%8F%B01-3-1-%E9%BA%BB%E5%B8%83%E5%8F%B0%E3%83%92%E3%83%AB%E3%82%BA%E6%A3%AEjp%E3%82%BF%E3%83%AF%E3%83%BC22f-at-sakana-ai",
+      "source": "Workable",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 58,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript, AWS, Docker, SQL",
+      "visa": [
+        "Asks for Japanese"
+      ],
+      "visa_level": "warn",
+      "found": "2026-12-14T07:54:06Z",
+      "closed": false
+    }
+  ]
+}

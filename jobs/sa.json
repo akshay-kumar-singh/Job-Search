@@ -1,0 +1,30 @@
+{
+  "key": "sa",
+  "name": "Saudi Arabia",
+  "updated": "2026-12-19T16:59:52Z",
+  "jobs": [
+    {
+      "id": "workable:07dfc272-3100-49e4-9534-ba6b0c54fd31",
+      "company": "National Parcel Stations Network Co.",
+      "title": "Full Stack Developer",
+      "location": "Riyadh, Saudi Arabia",
+      "url": "https://jobs.workable.com/view/1YoTNHLCX5UK6GXp9dvjGi/full-stack-developer-in-riyadh-at-national-parcel-stations-network-co.",
+      "source": "Workable",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 48,
+      "years": 1,
+      "stretch": false,
+      "why": "Redis, REST APIs, SQL, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": false
+    }
+  ]
+}

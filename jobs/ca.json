@@ -1,0 +1,191 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2026-12-19T16:59:52Z",
+  "jobs": [
+    {
+      "id": "remoteok:1139086",
+      "company": "Netomi",
+      "title": "SDE II Frontend (Contract)",
+      "location": "Remote - Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+      "source": "Remote OK",
+      "posted": "2026-12-17",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 79,
+      "years": 3,
+      "stretch": true,
+      "why": "React, Node.js, TypeScript, JavaScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-18T12:37:55Z",
+      "closed": false
+    },
+    {
+      "id": "ashby:amplitude:7b701a7d-c084-4688-9952-ae69981ab9bc",
+      "company": "Amplitude",
+      "title": "Software Engineer I, Session Replay - Product Engineering",
+      "location": "Vancouver",
+      "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 50,
+      "years": null,
+      "stretch": false,
+      "why": "React, TypeScript",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10629677",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS Fintech, AWS Fintech",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10629677/software-development-engineer-aws-fintech-aws-fintech",
+      "source": "Company careers",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Fintech",
+      "fit": 41,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Fintech, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-16T06:01:34Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10633466",
+      "company": "Amazon",
+      "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+      "source": "Company careers",
+      "posted": "2026-12-18",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 40,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, Microservices, AWS, SQL",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-18T21:56:05Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10629575",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Ads Marketing Tech",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10629575/software-development-engineer-ii-ads-marketing-tech",
+      "source": "Company careers",
+      "posted": "2026-12-15",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 39,
+      "years": 1,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-16T06:01:34Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10630633",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Alexa Connections, Sync Communications",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10630633/software-development-engineer-alexa-connections-sync-communications",
+      "source": "Company careers",
+      "posted": "2026-12-16",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 39,
+      "years": 1,
+      "stretch": false,
+      "why": "Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-16T17:10:14Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10628914",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Promotion Analytics and Optimization Services (PAOS)",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10628914/software-development-engineer-promotion-analytics-and-optimization-services-paos",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10628777",
+      "company": "Amazon",
+      "title": "Software Development Engineer , AWS CloudWatch",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10628777/software-development-engineer-aws-cloudwatch",
+      "source": "Company careers",
+      "posted": "2026-12-14",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-15T10:08:28Z",
+      "closed": false
+    }
+  ]
+}
