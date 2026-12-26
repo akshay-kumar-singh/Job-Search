@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { Application, Job, Status } from '../types'
+import type { Application, Profile, Status } from '../types'
+import { fetchLocal } from './api'
 import { isoDay } from './format'
+import { cleanProfile } from './profile'
 import { cleanState, EMPTY, mergeState, type SyncState } from './sync'
 
 const APPS_KEY = 'job-search:applications:v1'
 const REMOVED_KEY = 'job-search:removed:v1'
+const PROFILE_KEY = 'job-search:profile:v1'
 const SYNC_KEY = 'job-search:sync-key:v1'
 const SYNC_URL = '/api/applications'
 const KEY = /^[A-Za-z0-9_-]{32,128}$/
@@ -16,7 +19,8 @@ function readLocal(): SyncState {
   try {
     const apps = JSON.parse(localStorage.getItem(APPS_KEY) || '{}')
     const deleted = JSON.parse(localStorage.getItem(REMOVED_KEY) || '{}')
-    return cleanState({ apps, deleted }) ?? EMPTY
+    const profile = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null')
+    return cleanState({ apps, deleted, profile }) ?? EMPTY
   } catch {
     return EMPTY
   }
@@ -26,6 +30,7 @@ function writeLocal(state: SyncState) {
   try {
     localStorage.setItem(APPS_KEY, JSON.stringify(state.apps))
     localStorage.setItem(REMOVED_KEY, JSON.stringify(state.deleted))
+    if (state.profile) localStorage.setItem(PROFILE_KEY, JSON.stringify(state.profile))
   } catch {
     // private browsing or storage full: the online copy still has it
   }
@@ -53,9 +58,9 @@ function readSyncKey(): string {
 
 const now = () => new Date().toISOString()
 
-/** Jobs you acted on, with status and notes. Saved in this browser and online (Netlify), so a refresh, a cleared
- *  browser or another linked device shows the same list. */
-export function useApplications() {
+/** Jobs you acted on, with status and notes, and your details for the government jobs. Saved in this browser and online
+ *  (Netlify), so a refresh, a cleared browser or another linked device shows the same. */
+export function useSaved() {
   const [state, setState] = useState<SyncState>(readLocal)
   const [sync, setSync] = useState<SyncStatus>('saving')
   const [key] = useState(readSyncKey)
@@ -113,7 +118,7 @@ export function useApplications() {
     }
     const onOnline = () => void push()
     const onStorage = (e: StorageEvent) => {
-      if (e.key === APPS_KEY || e.key === REMOVED_KEY) setState(readLocal())
+      if (e.key === APPS_KEY || e.key === REMOVED_KEY || e.key === PROFILE_KEY) setState(readLocal())
     }
     document.addEventListener('visibilitychange', onVisible)
     window.addEventListener('online', onOnline)
@@ -141,19 +146,12 @@ export function useApplications() {
   )
 
   const track = useCallback(
-    (job: Job, country: string, status: Status = 'Applied') =>
+    (id: string, job: Application['job'], status: Status) =>
       change((prev) => {
         const deleted = { ...prev.deleted }
-        delete deleted[job.id]
-        const app: Application = {
-          id: job.id,
-          status,
-          appliedOn: isoDay(),
-          notes: prev.apps[job.id]?.notes ?? '',
-          updatedAt: now(),
-          job: { company: job.company, title: job.title, location: job.location, url: job.url, country },
-        }
-        return { apps: { ...prev.apps, [job.id]: app }, deleted }
+        delete deleted[id]
+        const app: Application = { id, status, appliedOn: isoDay(), notes: prev.apps[id]?.notes ?? '', updatedAt: now(), job }
+        return { ...prev, apps: { ...prev.apps, [id]: app }, deleted }
       }),
     [change],
   )
@@ -172,7 +170,7 @@ export function useApplications() {
         if (!prev.apps[id]) return prev
         const apps = { ...prev.apps }
         delete apps[id]
-        return { apps, deleted: { ...prev.deleted, [id]: now() } }
+        return { ...prev, apps, deleted: { ...prev.deleted, [id]: now() } }
       }),
     [change],
   )
@@ -187,14 +185,28 @@ export function useApplications() {
           apps[id] = { ...app, updatedAt: stamp }
           delete deleted[id]
         }
-        return { apps, deleted }
+        return { ...prev, apps, deleted }
       }),
     [change],
   )
 
-  const deviceLink = `${location.origin}${location.pathname}#sync=${key}`
-  return { apps: state.apps, track, update, remove, importApps, sync, deviceLink }
+  const saveProfile = useCallback((profile: Profile) => change((prev) => ({ ...prev, profile: { ...profile, updatedAt: now() } })), [change])
+
+  // While developing, my-details.json next to the code fills in your details; after that the newest change wins, there or here.
+  useEffect(() => {
+    if (!import.meta.env.DEV) return
+    void fetchLocal<unknown>('my-details.json')
+      .then((file) => {
+        const profile = cleanProfile(file)
+        if (profile && profile.updatedAt > (latest.current.profile?.updatedAt ?? '')) change((prev) => ({ ...prev, profile }))
+      })
+      .catch(() => {}) // no such file: the details are typed in instead
+  }, [change])
+
+  const deviceLink = `${location.origin}/#sync=${key}`
+  return { apps: state.apps, profile: state.profile ?? null, track, update, remove, importApps, saveProfile, sync, deviceLink }
 }
+export type Saved = ReturnType<typeof useSaved>
 
 /** A small UI preference (selected country, filters) remembered in this browser. */
 export function usePref<T>(key: string, initial: T) {

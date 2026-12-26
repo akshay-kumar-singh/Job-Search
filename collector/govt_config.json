@@ -1,0 +1,79 @@
+{
+  "about": "Settings for collector/govt.py. Patterns are regular expressions and ignore upper/lower case unless noted.",
+  "schedule": "Every 6 hours",
+  "max_pages_per_run": 1800,
+  "index_pages": 6,
+  "keep_for": {
+    "about": "Posts that need something outside this list are not published: the site is for a B.Tech Computer Science graduate. Everyone's exact check (age, marks, category) happens in the browser.",
+    "subjects": ["any", "computer", "engineering", "related"],
+    "kinds": ["", "btech", "bca", "bsc"]
+  },
+  "national": [
+    "\\bof India\\b", "\\bPassport\\b", "Tata Institute of Fundamental", "\\bTIFR\\b", "Mookerjee Port", "Port (?:Authority|Trust)", "Institute for Rural Industriali", "Space Applications Centre", "\\bIndian?\\b(?! ?Reserve Battalion)", "\\bNational\\b(?! (?:Health|Rural|AYUSH|Urban))", "\\bCentral\\b", "\\bAll India\\b", "\\bUnion\\b", "Government of India",
+    "\\bMinistry\\b", "Cabinet Secretariat", "Supreme Court", "^Staff Selection Commission", "\\bSSC (?:CGL|CHSL|GD|MTS|JE|CPO|Stenographer|Selection)", "Railway", "\\bRR[BC]\\b", "Freight Corridor", "\\bRITES\\b", "\\bIRCON\\b", "\\bRVNL\\b", "RailTel", "\\bCRIS\\b",
+    "Container Corporation", "\\bBharat\\b", "\\bHindustan\\b", "Bhabha", "Tata Memorial", "Defen[cs]e", "\\bDRDO\\b", "Armed Forces", "\\bArmy\\b", "\\bNavy\\b", "Air Force", "Coast Guard", "Border Security Force", "\\bBSF\\b", "Reserve Police Force", "\\bCRPF\\b", "Tibetan Border", "\\bITBP\\b", "\\bCISF\\b", "Sashastra Seema", "Assam Rifles",
+    "Intelligence Bureau", "Council of Scientific", "\\bCSIR\\b", "\\bICAR\\b", "\\bICMR\\b", "\\bASRB\\b", "Agricultural Scientists Recruitment", "\\bBRIC\\b", "\\bBARC\\b", "\\bISRO\\b", "Department of (?:Space|Atomic|Posts|Personnel|Revenue|Biotechnology|Science)", "Heavy Water Board", "Nuclear", "Atomic",
+    "Port (?:Authority|Trust)", "Coalfields", "\\bCoal\\b", "\\bNTPC\\b", "\\bNHPC\\b", "\\bNEEPCO\\b", "\\bSJVN\\b", "\\bPOWERGRID\\b", "Power Grid", "\\bONGC\\b", "\\bGAIL\\b", "\\bNLC\\b", "\\bNMDC\\b", "Mazagon Dock", "Garden Reach", "Cochin Shipyard", "Goa Shipyard", "Mishra Dhatu", "\\bMIDHANI\\b", "\\bHOCL\\b", "\\bEngineers India\\b", "Balmer Lawrie", "Braithwaite", "\\bWAPCOS\\b", "Munitions", "Ordnance", "\\bBEML\\b", "\\bAWEIL\\b",
+    "Cantonment Board", "Sainik School", "Kendriya Vidyalaya", "Navodaya", "Provident Fund", "\\bEPFO\\b", "Employees['’]? State Insurance", "\\bESIC\\b", "Insurance Co", "\\bLIC\\b", "\\bNABARD\\b", "\\bSIDBI\\b", "Small Industries", "\\bSEBI\\b", "Securities and Exchange Board", "\\bIRDAI?\\b", "Reserve Bank", "\\bIBPS\\b", "Banking Personnel", "\\bIDBI\\b", "Bank of (?:Baroda|India|Maharashtra)", "State Bank of India", "Canara Bank", "Punjab (?:National|(?:&|and) Sind) Bank", "UCO Bank", "Exim Bank", "Export.?Import Bank",
+    "Bureau of", "Food Safety and Standards", "Unique Identification", "\\bUIDAI\\b", "\\bNIC\\b", "\\bNIELIT\\b", "Advanced Computing", "\\bC-?DAC\\b", "Software Technology Parks", "e-?Marketplace", "Digital India", "Goods and Services Tax", "\\bCGST\\b", "Income Tax", "Customs", "Narcotics", "Debts Recovery", "\\bDRAT\\b", "Tribunal", "Lok Sabha", "Rajya Sabha",
+    "\\bIIT\\b", "\\bNIT\\b", "\\bIIM\\b", "\\bIISER\\b", "\\bIIIT(?:DM)?\\b", "\\bNIPER\\b", "\\bAIIMS\\b", "\\bPGIMER\\b", "\\bJIPMER\\b", "Jawaharlal (?:Institute|Nehru (?:University|Centre))", "Post ?Graduate Institute of Medical Education (?:and|&) Research", "Institute of Secretariat Training", "Maulana Azad National", "Visvesvaraya National", "Sardar Vallabhbhai National", "Motilal Nehru National",
+    "University of Delhi", "Delhi University", "Banaras Hindu University", "Aligarh Muslim", "Jamia Millia", "Visva.?Bharati", "Allahabad University", "University of Allahabad", "Rajendra Prasad Central", "Brahmaputra Board", "Coconut Development", "Spices Board", "Tea Board", "Coffee Board", "Rubber Board", "Silk Board", "Coir Board", "\\bKhadi\\b", "Sports Authority", "Public Enterprises Selection", "\\bWarehousing Corporation\\b",
+    "\\bTransport Undertaking\\b", "Delhi Subordinate Services", "\\bDSSSB\\b", "Delhi Development Authority", "Delhi Metro", "\\bDFCCIL\\b", "\\bEngineering Projects \\(India\\)", "Fertili[sz]ers? (?:and|&) Chemicals", "Chandigarh Administration", "Atal Bihari Vajpayee Institute of Medical", "Ram Manohar Lohia Hospital"
+  ],
+  "not_government": [
+    "\\bAmrita\\b", "Archery Association", "Tata Medical Cent", "Pimpri Chinchwad University", "City Union Bank", "Dhanlaxmi", "Integral University", "\\bTITS\\b", "\\bMCC Bank\\b", "\\bPrivate Limited\\b", "\\bPvt\\.? Ltd", "Army Public School", "Air ?Force School", "Navy Children School", "\\bAPS\\b", "\\bAWES\\b", "Producer Company", "Co-?operative Bank", "Cooperative Bank", "Sainik Bank", "Repco Home", "Ramakrishna Mission", "Prerna Innovative", "Bank Employees", "BOB Capital Markets", "\\bBOBCAPS\\b", "\\bDharamputra\\b"
+  ],
+  "states": {
+    "Andhra Pradesh": ["Andhra", "\\bAP(?:PSC|SRTC|CRDA|TRANSCO|EPDCL)?\\b", "Visakhapatnam", "Tirupati", "Amaravati", "Vijayawada", "Kadapa"],
+    "Arunachal Pradesh": ["Arunachal", "\\bAPSSB\\b", "Pasighat"],
+    "Assam": ["\\bAssam\\b", "\\bAPSC\\b", "\\bSLPRB\\b", "Guwahati", "Dibrugarh", "Bodoland", "Kamrup"],
+    "Bihar": ["\\bBihar\\b", "\\bBPSC\\b", "\\bBSSC\\b", "\\bBTSC\\b", "\\bCSBC\\b", "\\bBPSSC\\b", "\\bBSEB\\b", "\\bBSEIDC\\b", "\\bBIADA\\b", "Patna", "Muzaffarpur", "Bhagalpur", "Purnia", "Katihar", "Munger", "Champaran", "Begusarai", "Sheikhpura", "Madhepura", "Banka\\b", "Lakhisarai", "Nalanda"],
+    "Chandigarh": ["Chandigarh"],
+    "Chhattisgarh": ["Chhattisgarh", "\\bCG(?:PSC|SSB| ?Vyapam)\\b", "Raipur", "Bastar", "Jashpur", "Bilaspur \\(Chakar"],
+    "Delhi": ["Delhi", "\\bNCT\\b", "\\bMCD\\b"],
+    "Goa": ["\\bGoa\\b", "\\bGSSC\\b"],
+    "Gujarat": ["Gujarat", "\\bGPSC\\b", "\\bGSSSB\\b", "\\bGPSSB\\b", "\\bOJAS\\b", "Ahmedabad", "Vadodara", "Surat"],
+    "Haryana": ["Haryana", "\\bHPSC\\b", "\\bHSSC\\b", "Gurugram", "Rohtak", "Panchkula", "Kurukshetra University"],
+    "Himachal Pradesh": ["Himachal", "\\bHPPSC\\b", "\\bHPRCA\\b", "\\bHPSSC\\b", "\\bHPSEB", "Shimla", "Mandi\\b", "Hamirpur"],
+    "Jammu and Kashmir": ["Jammu", "Kashmir", "\\bJKSSB\\b", "\\bJKPSC\\b", "\\bJ ?& ?K\\b", "\\bJK\\b", "Srinagar", "Budgam"],
+    "Jharkhand": ["Jharkhand", "\\bJPSC\\b", "\\bJSSC\\b", "Ranchi", "Birsa"],
+    "Karnataka": ["Karnataka", "\\bKPSC\\b", "\\bKEA\\b", "\\bKPTCL\\b", "\\bKSP\\b", "Bangalore", "Bengaluru", "Mysuru", "Belagavi", "Dharwad"],
+    "Kerala": ["Kerala", "Thiruvananthapuram", "Kochi", "Kudumbashree", "Kannur", "Calicut University"],
+    "Ladakh": ["Ladakh", "\\bLeh\\b"],
+    "Madhya Pradesh": ["Madhya Pradesh", "\\bMP(?:PSC|ESB|PEB|RDC|UDC)?\\b", "Bhopal", "Indore", "Gwalior", "Jabalpur"],
+    "Maharashtra": ["Maharashtra", "\\bMPSC\\b", "Mumbai", "Pune", "Nagpur", "Nashik"],
+    "Manipur": ["Manipur"],
+    "Meghalaya": ["Meghalaya", "Shillong"],
+    "Mizoram": ["Mizoram", "Aizawl"],
+    "Nagaland": ["Nagaland"],
+    "Odisha": ["Odisha", "Orissa", "\\bOPSC\\b", "\\bOSSC\\b", "\\bOSSSC\\b", "Bhubaneswar", "Kalahandi"],
+    "Puducherry": ["Puducherry", "Pondicherry"],
+    "Punjab": ["\\bPunjab\\b", "\\bPPSC\\b", "\\bPSSSB\\b", "\\bPSPCL\\b", "Ludhiana", "Jalandhar", "Amritsar"],
+    "Rajasthan": ["Rajasthan", "\\bRPSC\\b", "\\bRSMSSB\\b", "\\bRSSB\\b", "Jaipur", "Jodhpur"],
+    "Sikkim": ["Sikkim"],
+    "Tamil Nadu": ["Tamil Nadu", "\\bTN(?:PSC|USRB|EB)?\\b", "Chennai", "Coimbatore", "Madurai", "Salem", "Anna University"],
+    "Telangana": ["Telangana", "\\bTG?SPSC\\b", "\\bTSLPRB\\b", "Hyderabad", "Warangal"],
+    "Tripura": ["Tripura", "\\bTPSC\\b", "Agartala"],
+    "Uttar Pradesh": ["Uttar Pradesh", "\\bUP\\b", "\\bU\\.P\\.", "\\bUPPSC\\b", "\\bUPSSSC\\b", "\\bUPPRPB\\b", "\\bUPSRTC\\b", "\\bUPESSC\\b", "\\bUPMRC\\b", "\\bKGBV\\b", "Lucknow", "Kanpur", "Prayagraj", "Varanasi", "Gorakhpur", "\\bECCE Educator\\b", "Basic Education Officer"],
+    "Uttarakhand": ["Uttarakhand", "\\bUKSSSC\\b", "\\bUKPSC\\b", "\\bUKMSSB\\b", "Dehradun", "Nainital"],
+    "West Bengal": ["West Bengal", "\\bWB(?:PSC|SSC|HRB|P)?\\b", "Kolkata", "Howrah", "Bengal"],
+    "Andaman and Nicobar": ["Andaman", "\\bA ?& ?N\\b"],
+    "Dadra and Nagar Haveli and Daman and Diu": ["Dadra", "Daman", "\\bDiu\\b"],
+    "Lakshadweep": ["Lakshadweep"]
+  },
+  "sectors": [
+    ["Teaching", "\\b(?:TGT|PGT|PRT|teachers?|lecturers?|professors?|faculty|educators?|principal|librarian)\\b"],
+    ["Banking and insurance", "\\bbank\\b|\\bbanking\\b|insurance|\\bLIC\\b|\\bNABARD\\b|\\bSIDBI\\b|\\bSEBI\\b|\\bRBI\\b|\\bIBPS\\b|\\bIPPB\\b|\\bNaBFID\\b|\\bIFSCA\\b|\\bPFRDA\\b|securities"],
+    ["Railways", "railway|\\bRR[BC]\\b|\\bRITES\\b|\\bIRCON\\b|\\bRVNL\\b|railtel|\\bCRIS\\b|freight corridor|metro rail|\\bmetro\\b|\\bIRCTC\\b|container corporation"],
+    ["Defence and police", "\\barmy\\b|\\bnavy\\b|\\bnaval\\b|air ?force|coast guard|police|\\bBSF\\b|\\bCRPF\\b|\\bCISF\\b|\\bITBP\\b|\\bSSB\\b|defen[cs]e|\\bDRDO\\b|constable|sub.?inspector|intelligence bureau|armed forces|ordnance|munitions|assam rifles|\\bjail\\b|prison"],
+    ["SSC and UPSC", "staff selection commission|union public service|\\bUPSC\\b|\\bSSC (?:CGL|CHSL|GD|MTS|JE|CPO|Steno|Selection)"],
+    ["Public sector companies", "\\blimited\\b|\\bltd\\b|corporation|\\bBHEL\\b|\\bBEL\\b|\\bHAL\\b|\\bECIL\\b|\\bNTPC\\b|\\bNHPC\\b|\\bGAIL\\b|\\bONGC\\b|\\bIOCL\\b|\\bBPCL\\b|\\bHPCL\\b|\\bSAIL\\b|\\bNMDC\\b|\\bPGCIL\\b|power ?grid|port authority|coalfields|shipyard|refinery"],
+    ["Health", "\\bAIIMS\\b|hospital|medical|health|\\bPGIMER\\b|\\bJIPMER\\b|\\bESIC\\b|\\bNHM\\b|cancer"],
+    ["Research and universities", "\\bCSIR\\b|\\bICAR\\b|\\bICMR\\b|\\bISRO\\b|\\bBARC\\b|\\bASRB\\b|\\bBRIC\\b|institute|university|vidyalaya|research|\\bIIT\\b|\\bNIT\\b|\\bIIIT\\b|\\bIIM\\b|\\bIISER\\b|college|space|atomic"],
+    ["Courts", "\\bcourt\\b|legal services|tribunal"]
+  ],
+  "official_sites": [
+    ["SSC", "https://ssc.gov.in/"], ["UPSC", "https://upsconline.gov.in/"], ["IBPS (banks)", "https://www.ibps.in/"], ["Railways (RRB)", "https://www.rrbapply.gov.in/"], ["BPSC", "https://bpsc.bihar.gov.in/"],
+    ["Bihar SSC", "https://bssc.bihar.gov.in/"], ["SBI careers", "https://sbi.co.in/web/careers"], ["National Career Service", "https://www.ncs.gov.in/"], ["Employment News", "https://employmentnews.gov.in/"]
+  ]
+}

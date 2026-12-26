@@ -1,13 +1,16 @@
-import type { Application, Status } from '../types'
+import type { Application, Profile, Status } from '../types'
 import { STATUSES } from '../types'
+import { cleanProfile } from './profile'
 
-// The list of jobs you acted on, as it is saved online (by netlify/functions/applications.mts) and in each browser.
+// The list of jobs you acted on and your details for the government jobs, as they are saved online (by netlify/functions/applications.mts) and in each browser.
 // Shared by the browser and the function, so both merge copies the same way.
 
 export interface SyncState {
   apps: Record<string, Application>
   /** id -> when it was removed (ISO time), so a removal on one device also reaches the others */
   deleted: Record<string, string>
+  /** your details for the government jobs, once you have given them */
+  profile?: Profile
 }
 
 export const EMPTY: SyncState = { apps: {}, deleted: {} }
@@ -37,6 +40,8 @@ export function mergeState(a: SyncState, b: SyncState, now = Date.now()): SyncSt
       out.apps[id] = app
     }
   }
+  const profile = a.profile && b.profile ? (b.profile.updatedAt > a.profile.updatedAt ? b.profile : a.profile) : (a.profile ?? b.profile)
+  if (profile) out.profile = profile
   return out
 }
 
@@ -67,7 +72,7 @@ function cleanApp(id: string, value: unknown): Application | null {
  *  null if it isn't a list at all. */
 export function cleanState(value: unknown): SyncState | null {
   if (!value || typeof value !== 'object') return null
-  const { apps, deleted } = value as { apps?: unknown; deleted?: unknown }
+  const { apps, deleted, profile } = value as { apps?: unknown; deleted?: unknown; profile?: unknown }
   if (!apps || typeof apps !== 'object' || (deleted != null && typeof deleted !== 'object')) return null
   const out: SyncState = { apps: {}, deleted: {} }
   for (const [id, app] of Object.entries(apps).slice(0, MAX_ITEMS)) {
@@ -77,5 +82,7 @@ export function cleanState(value: unknown): SyncState | null {
   for (const [id, when] of Object.entries(deleted ?? {}).slice(0, MAX_ITEMS)) {
     if (ID.test(id) && typeof when === 'string' && TIME.test(when)) out.deleted[id] = when
   }
+  const details = cleanProfile(profile)
+  if (details) out.profile = details
   return out
 }

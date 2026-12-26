@@ -3,7 +3,7 @@ name: Collect jobs
 on:
   schedule:
     - cron: "17 */6 * * *"   # every 6 hours (00:17, 06:17, 12:17, 18:17 UTC); GitHub sometimes starts it late
-  workflow_dispatch:         # run it now: Actions -> Collect jobs -> Run workflow (or "Run now on GitHub" on the website)
+  workflow_dispatch:         # run it now: Actions -> Collect jobs -> Run workflow (or "Check now on GitHub" on the website)
 
 permissions:
   contents: write            # publish the data branch with the built-in GITHUB_TOKEN (no keys to create)
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +34,12 @@ jobs:
 
       - name: Collect jobs
         run: python collector/jobbot.py --config collector/config.json --data data
+
+      # Reads about 1,500 pages the first time (10 minutes), later only new and changed ones.
+      - name: Collect government jobs
+        continue-on-error: true   # if this fails, the private jobs are still published and the last government list stays
+        timeout-minutes: 30
+        run: python collector/govt.py --data data
 
       - name: Publish to the data branch
         working-directory: data

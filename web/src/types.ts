@@ -93,5 +93,99 @@ export interface Application {
   appliedOn: string
   notes: string
   updatedAt?: string // when it last changed (ISO); when two devices disagree, the newest change wins
-  job: { company: string; title: string; location: string; url: string; country: string }
+  job: { company: string; title: string; location: string; url: string; country: string } // country: GOVT for a government job
+}
+export const GOVT = 'govt'
+
+// ---------------------------------------------------------------- government jobs
+
+/** One thing a government post asks for, as read from its listing by collector/eligibility.py. */
+export type Condition =
+  | { need: 'degree'; kind: string; in: string[]; percent?: number; cgpa?: number }
+  | { need: 'class12' | 'class10' | 'class8'; with?: string[]; percent?: number }
+  | { need: 'higher' | 'course' | 'cert' | 'language' | 'gender' | 'group'; name: string }
+  | { need: 'experience'; years: number | null }
+  | { need: 'physical'; text: string; height?: number }
+  | { need: 'residents' | 'unclear'; text: string }
+  | { need: 'typing' | 'computer' | 'not-graduate' | 'fresher' | 'postwise' | 'details' | 'reserved' }
+
+export interface AgeLimit {
+  min?: number[] // two numbers (lowest, highest) when the listing gives several and does not say which is this post's
+  max?: number[]
+  on?: string // the date the age is counted on
+  born_from?: string
+  born_to?: string
+  varies?: boolean
+  none?: boolean // the notification is known to give no age limit
+}
+
+export interface GovtPost {
+  name: string
+  total: number | null
+  general: number | null // seats for the general category; null when the listing does not say
+  ews: number | null
+  age: AgeLimit
+  /** Every clause must be met; a clause is met by any one of its alternatives; an alternative by all its conditions. */
+  needs: Condition[][][]
+  education: string
+}
+
+export interface GovtSource {
+  name: string
+  url: string
+}
+
+export interface GovtJob {
+  id: string
+  title: string
+  org: string
+  place: string // '' = all of India, a state's name, or '?' when it is not clear
+  sector: string
+  type: 'Regular' | 'Contract' | 'Apprentice'
+  opens: string
+  closes: string
+  exam: string
+  fee: string
+  salary: string
+  location: string
+  mode: string
+  total: number | null
+  caution: string // a group some of the wording limits the job to
+  links: { apply: string; notification: string; website: string }
+  source: GovtSource
+  other?: { source: GovtSource; closes: string; closed_to: string; caution: string; posts: GovtPost[] }
+  listed: string
+  found: string
+  posts: GovtPost[]
+}
+
+export interface GovtData {
+  updated: string
+  schedule: string
+  checked: number
+  sources: (GovtSource & { ok: boolean; listed: number })[]
+  official_sites: [string, string][]
+  jobs: GovtJob[]
+}
+
+/** The person's own details. Kept in their browser (and their private online copy), never in the code or the job data. */
+export interface Profile {
+  name: string
+  born: string // YYYY-MM-DD
+  gender: 'male' | 'female'
+  ews: boolean // has an EWS certificate
+  state: string
+  class10: number // marks in %
+  class12: number
+  class12Subjects: string[]
+  degree: string // as written on the certificate, for display
+  degreeKind: string // btech, bca, bsc, ...
+  degreeSubjects: string[]
+  degreeMarks: number // in %
+  degreeCgpa: number | null // out of 10
+  workingSince: string // YYYY-MM of the first job, '' if none
+  heightCm: number | null
+  languages: string[] // besides Hindi and English
+  has: string[] // certificates: ccc, olevel, licence, ...
+  updatedAt: string // ISO time; when two copies disagree, the newest wins
 }

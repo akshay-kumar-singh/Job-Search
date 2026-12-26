@@ -1,7 +1,7 @@
 import { getStore } from '@netlify/blobs'
 import { cleanState, EMPTY, mergeState } from '../../src/lib/sync'
 
-// Saves your list of applications online, so every device you link shows the same list.
+// Saves your applications and your details for the government jobs online, so every device you link shows the same.
 // The browser sends its copy with its secret key; this merges it with the saved copy (newest change wins for each job)
 // and returns the result. Lists are stored in Netlify Blobs under a hash of the key, never the key itself.
 

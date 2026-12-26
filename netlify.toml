@@ -11,6 +11,27 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# The app shows its own pages, so their addresses all load the same file.
+[[redirects]]
+  from = "/private"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/private/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/govt"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/govt/*"
+  to = "/index.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]

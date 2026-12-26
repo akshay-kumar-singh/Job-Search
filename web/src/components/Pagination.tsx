@@ -1,4 +1,5 @@
 import { pageList } from '../lib/paging'
+import Icon from './Icon'
 
 interface Props {
   page: number
@@ -12,12 +13,12 @@ export default function Pagination({ page, pages, onPage }: Props) {
   const go = (next: number) => onPage(Math.min(Math.max(1, next), pages))
 
   return (
-    <nav aria-label="Pages" className="flex items-center justify-between gap-2 pt-2 sm:justify-center">
+    <nav aria-label="Pages" className="flex items-center justify-between gap-2 pt-3">
       <button type="button" onClick={() => go(page - 1)} disabled={page === 1} className="btn btn-secondary" aria-label="Previous page">
-        ← <span className="hidden sm:inline">Previous</span>
+        <Icon name="left" className="size-4" /> <span className="hidden sm:inline">Previous</span>
       </button>
-      <span className="text-sm text-muted sm:hidden">
-        Page <b className="font-display font-extrabold text-ink">{page}</b> of {pages}
+      <span className="text-[0.9375rem] text-muted sm:hidden">
+        Page <b className="font-semibold text-ink">{page}</b> of {pages}
       </span>
       <ol className="hidden items-center gap-1 sm:flex">
         {pageList(page, pages).map((p, i) => (
@@ -32,9 +33,7 @@ export default function Pagination({ page, pages, onPage }: Props) {
                 onClick={() => go(p)}
                 aria-current={p === page ? 'page' : undefined}
                 aria-label={`Page ${p}`}
-                className={`h-9 min-w-9 rounded-full px-3 font-display text-sm font-bold transition ${
-                  p === page ? 'bg-ink text-white' : 'text-muted hover:bg-paper-subtle hover:text-ink'
-                }`}
+                className={`h-10 min-w-10 rounded-lg px-2 font-semibold transition ${p === page ? 'bg-accent text-white' : 'text-muted hover:bg-sunken hover:text-ink'}`}
               >
                 {p}
               </button>
@@ -43,7 +42,7 @@ export default function Pagination({ page, pages, onPage }: Props) {
         ))}
       </ol>
       <button type="button" onClick={() => go(page + 1)} disabled={page === pages} className="btn btn-secondary" aria-label="Next page">
-        <span className="hidden sm:inline">Next</span> →
+        <span className="hidden sm:inline">Next</span> <Icon name="right" className="size-4" />
       </button>
     </nav>
   )

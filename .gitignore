@@ -2,6 +2,7 @@
 /data/
 
 # Personal documents - never committed
+my-details.json
 resume/
 *.pdf
 *.docx
