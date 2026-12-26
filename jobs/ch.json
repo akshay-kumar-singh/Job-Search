@@ -1,0 +1,30 @@
+{
+  "key": "ch",
+  "name": "Switzerland",
+  "updated": "2026-12-26T21:46:31Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:software-engineer-web-crawling-zurich-56042",
+      "company": "Exa",
+      "title": "Software Engineer, Web Crawling",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-web-crawling-zurich-56042",
+      "source": "Arbeitnow",
+      "posted": "2026-12-24",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": null,
+      "stretch": false,
+      "why": "TypeScript, JavaScript",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-24T22:50:03Z",
+      "closed": false
+    }
+  ]
+}

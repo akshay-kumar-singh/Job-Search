@@ -1,0 +1,30 @@
+{
+  "key": "jp",
+  "name": "Japan",
+  "updated": "2026-12-26T21:46:31Z",
+  "jobs": [
+    {
+      "id": "workable:mercari:053899840C",
+      "company": "Mercari",
+      "title": "Software Engineer (HR Product) - Mercari",
+      "location": "Minato City, Japan",
+      "url": "https://apply.workable.com/j/053899840C",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": true,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "Title match only - this listing has no description",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-22T13:57:09Z",
+      "closed": false
+    }
+  ]
+}

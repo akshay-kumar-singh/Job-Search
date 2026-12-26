@@ -1,0 +1,123 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2026-12-26T21:46:31Z",
+  "jobs": [
+    {
+      "id": "workable:fa5e8134-8c6e-4633-b3bb-535015bc1f9f",
+      "company": "Neurohire.Ai",
+      "title": "Full Stack Developer",
+      "location": "Canada / Remote",
+      "url": "https://jobs.workable.com/view/wVaBCVdbatCQQerN9aTfVv/remote-full-stack-developer-in-canada-at-neurohire.ai",
+      "source": "Workable",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 100,
+      "years": null,
+      "stretch": false,
+      "why": "React, Node.js, TypeScript, Next.js, JavaScript, Express, MongoDB, PostgreSQL, REST APIs, AWS, Docker",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-25T05:57:16Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10635435",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Central Reliability and Response Engineering (CRRE)",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10635435/software-development-engineer-central-reliability-and-response-engineering-crre",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-22T23:01:04Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10627200",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS Resilience Incident Prevention",
+      "location": "Vancouver, British Columbia, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10627200/software-development-engineer-aws-resilience-incident-prevention",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-23T05:57:31Z",
+      "closed": false
+    },
+    {
+      "id": "amazon:10617316",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+      "location": "Toronto, Ontario, CAN",
+      "url": "https://www.amazon.jobs/en/jobs/10617316/software-development-engineer-ii-aws-identity-iam-identity-center",
+      "source": "Company careers",
+      "posted": "2026-12-23",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": 2,
+      "stretch": false,
+      "why": "AWS, Payments",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-23T22:53:50Z",
+      "closed": false
+    },
+    {
+      "id": "greenhouse:affirm:8234910003",
+      "company": "Affirm",
+      "title": "Software Engineer I",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+      "source": "Company careers",
+      "posted": "2026-12-22",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "BNPL",
+      "fit": 40,
+      "years": null,
+      "stretch": false,
+      "why": "React",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-22T13:57:09Z",
+      "closed": true,
+      "closed_on": "2026-12-23"
+    }
+  ]
+}

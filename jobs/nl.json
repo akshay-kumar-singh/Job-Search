@@ -1,0 +1,53 @@
+{
+  "key": "nl",
+  "name": "Netherlands",
+  "updated": "2026-12-26T21:46:31Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:front-end-developer-rotterdam-183036",
+      "company": "Mendix",
+      "title": "Front-end Developer",
+      "location": "Rotterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/front-end-developer-rotterdam-183036",
+      "source": "Arbeitnow",
+      "posted": "2026-12-21",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 58,
+      "years": 3,
+      "stretch": true,
+      "why": "React, TypeScript",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-21T05:30:59Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:python-backend-engineer-amsterdam-166235",
+      "company": "Teampicnic",
+      "title": "Python Backend Engineer",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+      "source": "Arbeitnow",
+      "posted": "2026-12-20",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 46,
+      "years": null,
+      "stretch": false,
+      "why": "MongoDB, PostgreSQL, Microservices, AWS, Docker, Kafka, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-20T04:54:52Z",
+      "closed": false
+    }
+  ]
+}
