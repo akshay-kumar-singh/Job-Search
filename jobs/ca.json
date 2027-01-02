@@ -1,0 +1,31 @@
+{
+  "key": "ca",
+  "name": "Canada",
+  "updated": "2027-01-02T13:36:47Z",
+  "jobs": [
+    {
+      "id": "ashby:benevity:6e00cf7a-b465-4b83-b7c6-b6fa9cfb9dc3",
+      "company": "Benevity",
+      "title": "Software Developer II",
+      "location": "Calgary, Alberta / Vancouver, British Columbia",
+      "url": "https://jobs.ashbyhq.com/benevity/6e00cf7a-b465-4b83-b7c6-b6fa9cfb9dc3",
+      "source": "Company careers",
+      "posted": "2026-12-29",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 60,
+      "years": 3,
+      "stretch": true,
+      "why": "React, JavaScript, REST APIs, AWS",
+      "visa": [
+        "No mention of visa sponsorship - ask before applying"
+      ],
+      "visa_level": "",
+      "found": "2026-12-29T23:32:06Z",
+      "closed": true,
+      "closed_on": "2027-01-02"
+    }
+  ]
+}

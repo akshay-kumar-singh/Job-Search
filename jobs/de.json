@@ -1,0 +1,30 @@
+{
+  "key": "de",
+  "name": "Germany",
+  "updated": "2027-01-02T13:36:47Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:software-engineer-munich-301659",
+      "company": "Manex AI GmbH",
+      "title": "Software Engineer (f/m/d)",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-301659",
+      "source": "Arbeitnow",
+      "posted": "2026-12-31",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 69,
+      "years": 2,
+      "stretch": false,
+      "why": "React, TypeScript, PostgreSQL, AWS, Docker",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-31T23:32:30Z",
+      "closed": false
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "key": "nl",
+  "name": "Netherlands",
+  "updated": "2027-01-02T13:36:47Z",
+  "jobs": [
+    {
+      "id": "arbeitnow:backend-engineer-payments-team-amsterdam-26365",
+      "company": "Fastned",
+      "title": "Backend Engineer - Payments Team",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/fastned/backend-engineer-payments-team-amsterdam-26365",
+      "source": "Arbeitnow",
+      "posted": "2026-12-29",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 53,
+      "years": 3,
+      "stretch": true,
+      "why": "PostgreSQL, Microservices, REST APIs, AWS, Kafka, SQL, Payments",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-29T23:32:06Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:product-engineer-shop-amsterdam-285585",
+      "company": "Insify",
+      "title": "Product Engineer, Shop",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/insify/product-engineer-shop-amsterdam-285585",
+      "source": "Arbeitnow",
+      "posted": "2026-12-28",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Insurtech",
+      "fit": 51,
+      "years": 3,
+      "stretch": true,
+      "why": "TypeScript, AWS, Fintech, Payments",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-29T01:52:25Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:software-engineer-insurance-platform-amsterdam-455",
+      "company": "Insify",
+      "title": "Software Engineer, Insurance Platform",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/insify/software-engineer-insurance-platform-amsterdam-455",
+      "source": "Arbeitnow",
+      "posted": "2027-01-01",
+      "salary": "",
+      "target": false,
+      "fintech": true,
+      "sector": "Insurtech",
+      "fit": 51,
+      "years": 3,
+      "stretch": true,
+      "why": "TypeScript, AWS, Fintech, Payments",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2027-01-01T06:46:15Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:medior-software-engineer-amsterdam-225386",
+      "company": "Spectral",
+      "title": "Medior Software Engineer",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+      "source": "Arbeitnow",
+      "posted": "2026-12-31",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 36,
+      "years": 3,
+      "stretch": true,
+      "why": "PostgreSQL, Docker",
+      "visa": [
+        "Mentions visa sponsorship or relocation"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-31T23:32:30Z",
+      "closed": false
+    },
+    {
+      "id": "arbeitnow:python-software-engineer-product-team-utrecht-262086",
+      "company": "Channable",
+      "title": "Python Software Engineer - Product team",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/channable/python-software-engineer-product-team-utrecht-262086",
+      "source": "Arbeitnow",
+      "posted": "2026-12-31",
+      "salary": "",
+      "target": false,
+      "fintech": false,
+      "sector": "",
+      "fit": 35,
+      "years": null,
+      "stretch": false,
+      "why": "PostgreSQL, Redis, GraphQL, SQL",
+      "visa": [
+        "Mentions visa sponsorship or relocation",
+        "Asks for an existing right to work"
+      ],
+      "visa_level": "good",
+      "found": "2026-12-31T23:32:30Z",
+      "closed": false
+    }
+  ]
+}
